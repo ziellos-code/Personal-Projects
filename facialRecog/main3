@@ -1,0 +1,73 @@
+import cv2
+import numpy as np
+
+# Load the input video and the three images
+video = cv2.VideoCapture(0)
+video.set(3, 4000)
+video.set(4, 4500)
+
+image1 = cv2.imread('suspectImages/mukund.jpg') 
+#image2of1 = cv2.imread('Mukund2.jpeg')
+image2 = cv2.imread('suspectImages/akash.jpeg')
+image3 = cv2.imread('suspectImages/dhrithi.jpg')
+image4 = cv2.imread('suspectImages/maanya.jpg')
+image5 = cv2.imread('suspectImages/ritu.jpg')
+#newimage = cv2.imread('additional_img.jpeg')
+
+# Convert the images and video frames to the same color space and size
+#print(len(image1of1.shape))
+image1 = cv2.cvtColor(image1, cv2.COLOR_BGR2GRAY)
+#image2of1 = cv2.cvtColor(image2of1, cv2.COLOR_BGR2GRAY)
+image2 = cv2.cvtColor(image2, cv2.COLOR_BGR2GRAY)
+#image2of2 = cv2.cvtColor(image2of2, cv2.COLOR_BGR2GRAY)
+image3 = cv2.cvtColor(image3, cv2.COLOR_BGR2GRAY)
+image4 = cv2.cvtColor(image4, cv2.COLOR_BGR2GRAY)
+image5 = cv2.cvtColor(image5, cv2.COLOR_BGR2GRAY)
+#newimage = cv2.cvtColor(newimage, cv2.COLOR_BGR2GRAY)
+
+# Define a comparison threshold
+threshold = 104
+
+# Loop through each frame of the video
+while True:
+    # Read the next frame from the video
+    ret, frame = video.read()
+    
+    # Break out of the loop if the video is finished
+    if not ret:
+        break
+    
+    # Convert the video frame to grayscale
+    gray_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+    
+    # Compare the three images with the video frame using MSE
+    mse1 = np.mean((gray_frame.reshape(960,960) - image1)**2)
+    mse2 = np.mean((gray_frame.reshape(960,960) - image2)**2)
+    mse3 = np.mean((gray_frame.reshape(960,960) - image3)**2)
+    mse4 = np.mean((gray_frame.reshape(960,960) - image4)**2)
+    mse5 = np.mean((gray_frame.reshape(960,960) - image5)**2)
+    #mseAdditional = np.mean((gray_frame - newimage)**2)
+    
+    # Check if any of the images are a match based on the threshold
+    if (mse1 < mse2 and mse1 < mse3 and mse1 < threshold and mse1 < mse4 and mse1 < mse5):# or (mse1 < """mse2""" and mse1 < mse3 and mse1 < threshold and mse1 < """mse4""" and mse1 < mse5): # and mse1 < mseAdditional:
+        print("Bryan Adams is the best match!")
+        print(mse1)
+    elif mse2 < mse1 and mse2 < mse3 and mse2 < threshold and mse2<mse4 and mse2<mse5: # and mse2 < mseAdditional:
+        print("Michael Jackson is the best match!")
+        print(mse2)
+    elif mse3 < mse1 and mse3 < mse2 and mse3 < threshold and mse3<mse4 and mse3<mse5:# and mse3 < mseAdditional:
+        print("Whitney Houston is the best match!")
+        print(mse3)
+    elif mse4<mse1 and mse4<mse2 and mse4<mse3 and mse4<mse5 and mse4<threshold:
+        print("Madonna is the best match")
+        print(mse4)
+    elif mse5<mse1 and mse5<mse2 and mse5<mse3 and mse5<mse4 and mse5<threshold:
+        print("Tina Turner is the best match")
+        print(mse5)
+    #if mseAdditional < mse1 and mseAdditional < """mse2""" and mseAdditional < mse3:
+        #print("The newly added image is the closest match")
+    else:
+        print("Checking for a better match")
+
+    cv2.imshow("Webcam", frame)
+    cv2.waitKey(1)
