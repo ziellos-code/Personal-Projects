@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="32dp"
+    tools:context=".AdditionalInfoActivity">
+
+    <EditText
+        android:id="@+id/edtFatherIncome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Father Income">
+    </EditText>
+
+        <EditText
+            android:id="@+id/edtMotherIncome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtFatherIncome"
+            android:hint="Mother Income">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtHomeAddress1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtMotherIncome"
+            android:hint="Home Address1">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtHomeAddress2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtHomeAddress1"
+            android:hint="Home Address2">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtHomeAddress3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtHomeAddress2"
+            android:hint="Home Address3">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtSchoolAnnualFee"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtHomeAddress3"
+            android:hint="School Annual Fee">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtScholarshipAvailDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtSchoolAnnualFee"
+            android:hint="Scholarship Availed Date">
+        </EditText>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/edtScholarshipAvailDate"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:text="Save and Continue"
+            android:textAllCaps="false"/>
+
+</RelativeLayout>

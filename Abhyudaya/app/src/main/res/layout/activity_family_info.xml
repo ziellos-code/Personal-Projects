@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="32dp"
+    tools:context=".FamilyInfoActivity">
+
+        <EditText
+            android:id="@+id/edtFatherName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="Father Name">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtMotherName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtFatherName"
+            android:hint="Mother Name">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtFatherOccupation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtMotherName"
+            android:hint="Father Occupation">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtMotherOccupation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtFatherOccupation"
+            android:hint="Mother Occupation">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtFatherPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtMotherOccupation"
+            android:hint="Father Phone">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtMotherPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtFatherPhone"
+            android:hint="Mother Phone">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtNoOfSiblings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtMotherPhone"
+            android:hint="No. of Siblings">
+        </EditText>
+
+        <EditText
+            android:id="@+id/edtNoOfFamMembers"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/edtNoOfSiblings"
+            android:hint="No. of Family Members">
+        </EditText>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/edtNoOfFamMembers"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:text="Save and Continue"
+            android:textAllCaps="false"/>
+
+
+
+
+
+</RelativeLayout>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:context=".AdditionalInfoFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Additional Info"
+            android:textSize="20sp"
+            android:layout_weight="1"
+            android:textColor="@color/purple_500"/>
+        <Button
+            android:id="@+id/btnEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:text="Edit"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Father Income : "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mother Income : "
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="School Annual Fee : "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scholarship Availed Date "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home Address : "
+                android:textSize="18sp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="24dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtFatherIncome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Father Income"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtMotherIncome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mother Income"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/txtSchoolFee"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="School Fee"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtScholarshipDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scholarship Date"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtHomeAddress1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home Address1"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtHomeAddress2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home Address2"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/txtHomeAddress3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home Address3"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

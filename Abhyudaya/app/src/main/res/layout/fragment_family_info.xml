@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="wrap_content"
+    tools:context=".FamilyInfoFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Family Info"
+            android:textSize="20sp"
+            android:layout_weight="1"
+            android:textColor="@color/purple_500"/>
+        <Button
+            android:id="@+id/btnEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:text="Edit"/>
+    </LinearLayout>    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Father Name : "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mother Name : "
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Father Occupation : "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mother Occupation : "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Father Phone : "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mother Phone : "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No. of Siblings : "
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No. of Family Members : "
+                android:textSize="18sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="24dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtFatherName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Father Name"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtMotherName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mother Name"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/txtFatherOccn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Father Occupation"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtMotherOccn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mother Occupation"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtFatherPhone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Father Phone"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/txtMotherPhone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mother Phone"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/txtNoOfSibl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No. of Siblings"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/txtNoOfFamMem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No. of Fam Mem"
+                android:textSize="18sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+
+</LinearLayout>
